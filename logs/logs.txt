@@ -1,0 +1,52 @@
+INFO Server started successfully
+INFO User rahul logged in
+INFO User admin logged in
+WARNING High CPU usage detected
+ERROR Database connection failed
+INFO Database connection restored
+INFO Backup process started
+INFO Backup completed successfully
+ERROR Permission denied for user guest
+WARNING Disk space running low
+INFO New user created
+INFO Group devops created
+ERROR Authentication failed
+INFO File permissions updated
+INFO File ownership changed
+WARNING Memory usage above 80%
+ERROR Application crashed
+INFO Application restarted
+INFO Docker container started
+ERROR Docker container stopped unexpectedly
+INFO Jenkins build started
+INFO Jenkins build successful
+WARNING Network latency detected
+ERROR Deployment failed
+INFO Deployment successful
+INFO User rahul logged out
+INFO User admin logged out
+INFO System health check completed
+WARNING Multiple failed login attempts
+INFO Server running normally
+DEBUG Checking system configuration
+DEBUG Loading environment variables
+ERROR File not found
+WARNING Invalid configuration detected
+INFO Network connection established
+ERROR Connection timeout
+INFO SSH service started
+INFO Docker image downloaded
+DEBUG Checking file permissions
+ERROR Access denied
+WARNING Server response is slow
+INFO Application running on port 8080
+INFO Database backup completed
+ERROR Jenkins build failed
+INFO Git repository cloned
+INFO Git changes committed
+WARNING Uncommitted changes detected
+DEBUG Executing shell script
+ERROR Script execution failed
+INFO Server shutdown successfully
+
+

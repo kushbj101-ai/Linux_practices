@@ -1,0 +1,6 @@
+id
+whoami
+groups
+chmod
+chown
+umask
